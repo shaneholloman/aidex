@@ -1,5 +1,3 @@
-import { fetch } from "node-fetch-native";
-
 const MODELDB_URL = "https://models.dev/api.json";
 
 interface RawModel {

@@ -52,12 +52,8 @@
   },
   "packageManager": "pnpm@9.14.4",
   "dependencies": {
-    "colorette": "^2.0.20",
     "minisearch": "^7.1.1",
     "mri": "^1.2.0",
-    "node-fetch-native": "^1.6.4",
-    "pathe": "^2.0.1",
-    "picocolors": "^1.1.1",
-    "confbox": "^0.1.8"
+    "picocolors": "^1.1.1"
   }
 }

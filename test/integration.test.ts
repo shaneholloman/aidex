@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { spawnSync } from "node:child_process";
-import { resolve } from "pathe";
+import { resolve } from "node:path";
 
 // Run the CLI through tsx so the TypeScript source is executed directly.
 const cliPath = resolve(__dirname, "../src/cli.ts");
